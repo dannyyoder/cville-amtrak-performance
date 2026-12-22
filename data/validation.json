@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:18:52+00:00",
+ "generated_at": "2026-12-22T18:00:05+00:00",
  "on_time_minutes": 15,
  "model": {
   "version": 1,
@@ -15,12 +15,12 @@
   "last_checked": "2026-12-01"
  },
  "live": {
-  "trips": 2972,
-  "brier": 0.1988,
-  "baseline_brier": 0.1946,
+  "trips": 3012,
+  "brier": 0.1981,
+  "baseline_brier": 0.1937,
   "predicted": 0.684,
-  "actual": 0.627,
-  "range_hit": 0.824,
+  "actual": 0.629,
+  "range_hit": 0.826,
   "calibration": [
    {
     "bin": "20-30%",
@@ -30,63 +30,63 @@
    },
    {
     "bin": "30-40%",
-    "trips": 188,
+    "trips": 192,
     "predicted": 0.37,
-    "actual": 0.436
+    "actual": 0.448
    },
    {
     "bin": "40-50%",
-    "trips": 586,
-    "predicted": 0.444,
-    "actual": 0.334
+    "trips": 594,
+    "predicted": 0.445,
+    "actual": 0.33
    },
    {
     "bin": "50-60%",
-    "trips": 164,
-    "predicted": 0.545,
-    "actual": 0.396
+    "trips": 171,
+    "predicted": 0.546,
+    "actual": 0.421
    },
    {
     "bin": "60-70%",
-    "trips": 200,
+    "trips": 205,
     "predicted": 0.653,
-    "actual": 0.595
+    "actual": 0.605
    },
    {
     "bin": "70-80%",
-    "trips": 740,
+    "trips": 746,
     "predicted": 0.753,
-    "actual": 0.699
+    "actual": 0.701
    },
    {
     "bin": "80-90%",
-    "trips": 779,
+    "trips": 785,
     "predicted": 0.842,
-    "actual": 0.773
+    "actual": 0.775
    },
    {
     "bin": "90-100%",
-    "trips": 265,
+    "trips": 269,
     "predicted": 0.97,
     "actual": 0.985
    }
   ],
   "by_lead": {
    "1": {
-    "trips": 626,
-    "brier": 0.1981,
-    "baseline_brier": 0.1954,
+    "trips": 636,
+    "brier": 0.1972,
+    "baseline_brier": 0.1942,
     "predicted": 0.675,
-    "actual": 0.625,
-    "range_hit": 0.812
+    "actual": 0.627,
+    "range_hit": 0.814
    },
    "3": {
-    "trips": 614,
-    "brier": 0.197,
-    "baseline_brier": 0.1935,
-    "predicted": 0.678,
-    "actual": 0.617,
-    "range_hit": 0.819
+    "trips": 624,
+    "brier": 0.1962,
+    "baseline_brier": 0.1924,
+    "predicted": 0.677,
+    "actual": 0.62,
+    "range_hit": 0.822
    },
    "7": {
     "trips": 616,
@@ -97,54 +97,54 @@
     "range_hit": 0.821
    },
    "14": {
-    "trips": 617,
-    "brier": 0.1986,
-    "baseline_brier": 0.1931,
-    "predicted": 0.687,
-    "actual": 0.634,
-    "range_hit": 0.831
+    "trips": 627,
+    "brier": 0.1978,
+    "baseline_brier": 0.192,
+    "predicted": 0.686,
+    "actual": 0.636,
+    "range_hit": 0.834
    },
    "28": {
-    "trips": 499,
-    "brier": 0.2071,
-    "baseline_brier": 0.2,
+    "trips": 509,
+    "brier": 0.2056,
+    "baseline_brier": 0.1985,
     "predicted": 0.704,
-    "actual": 0.627,
-    "range_hit": 0.84
+    "actual": 0.631,
+    "range_hit": 0.843
    }
   },
   "by_route": {
    "CVS->NYP": {
-    "trips": 812,
-    "brier": 0.1488,
-    "baseline_brier": 0.158,
-    "predicted": 0.797,
-    "actual": 0.78,
-    "range_hit": 0.815
+    "trips": 824,
+    "brier": 0.1477,
+    "baseline_brier": 0.1563,
+    "predicted": 0.796,
+    "actual": 0.783,
+    "range_hit": 0.818
    },
    "CVS->WAS": {
-    "trips": 827,
-    "brier": 0.221,
-    "baseline_brier": 0.2152,
-    "predicted": 0.656,
-    "actual": 0.577,
-    "range_hit": 0.8
+    "trips": 835,
+    "brier": 0.2209,
+    "baseline_brier": 0.2155,
+    "predicted": 0.655,
+    "actual": 0.581,
+    "range_hit": 0.802
    },
    "NYP->CVS": {
-    "trips": 569,
-    "brier": 0.2348,
-    "baseline_brier": 0.2207,
-    "predicted": 0.594,
+    "trips": 577,
+    "brier": 0.2341,
+    "baseline_brier": 0.2197,
+    "predicted": 0.593,
     "actual": 0.51,
-    "range_hit": 0.847
+    "range_hit": 0.849
    },
    "WAS->CVS": {
-    "trips": 764,
-    "brier": 0.2013,
-    "baseline_brier": 0.1918,
+    "trips": 776,
+    "brier": 0.2002,
+    "baseline_brier": 0.1905,
     "predicted": 0.662,
-    "actual": 0.605,
-    "range_hit": 0.842
+    "actual": 0.606,
+    "range_hit": 0.844
    }
   },
   "by_month": {
@@ -165,30 +165,30 @@
     "range_hit": 0.782
    },
    "2026-12": {
-    "trips": 1202,
-    "brier": 0.1916,
-    "baseline_brier": 0.1929,
-    "predicted": 0.681,
-    "actual": 0.667,
-    "range_hit": 0.869
+    "trips": 1242,
+    "brier": 0.19,
+    "baseline_brier": 0.1907,
+    "predicted": 0.68,
+    "actual": 0.671,
+    "range_hit": 0.873
    }
   },
   "first": "2026-10-13",
   "last": "2026-12-21"
  },
  "replay": {
-  "trips": 2091,
-  "brier": 0.1905,
-  "baseline_brier": 0.1984,
-  "predicted": 0.613,
-  "actual": 0.589,
-  "range_hit": 0.805,
+  "trips": 2086,
+  "brier": 0.1906,
+  "baseline_brier": 0.1981,
+  "predicted": 0.614,
+  "actual": 0.591,
+  "range_hit": 0.806,
   "calibration": [
    {
     "bin": "0-10%",
-    "trips": 6,
-    "predicted": 0.092,
-    "actual": 0.167
+    "trips": 5,
+    "predicted": 0.091,
+    "actual": 0.2
    },
    {
     "bin": "10-20%",
@@ -198,38 +198,38 @@
    },
    {
     "bin": "20-30%",
-    "trips": 189,
+    "trips": 185,
     "predicted": 0.25,
-    "actual": 0.185
+    "actual": 0.189
    },
    {
     "bin": "30-40%",
-    "trips": 154,
+    "trips": 155,
     "predicted": 0.357,
-    "actual": 0.364
+    "actual": 0.368
    },
    {
     "bin": "40-50%",
     "trips": 231,
     "predicted": 0.448,
-    "actual": 0.407
+    "actual": 0.398
    },
    {
     "bin": "50-60%",
-    "trips": 256,
+    "trips": 254,
     "predicted": 0.554,
-    "actual": 0.508
+    "actual": 0.516
    },
    {
     "bin": "60-70%",
-    "trips": 352,
-    "predicted": 0.653,
-    "actual": 0.619
+    "trips": 353,
+    "predicted": 0.652,
+    "actual": 0.62
    },
    {
     "bin": "70-80%",
-    "trips": 413,
-    "predicted": 0.751,
+    "trips": 412,
+    "predicted": 0.752,
     "actual": 0.731
    },
    {
@@ -240,63 +240,63 @@
    },
    {
     "bin": "90-100%",
-    "trips": 145,
+    "trips": 146,
     "predicted": 0.952,
-    "actual": 0.972
+    "actual": 0.973
    }
   ],
   "by_lead": {
    "7": {
-    "trips": 2091,
-    "brier": 0.1905,
-    "baseline_brier": 0.1984,
-    "predicted": 0.613,
-    "actual": 0.589,
-    "range_hit": 0.805
+    "trips": 2086,
+    "brier": 0.1906,
+    "baseline_brier": 0.1981,
+    "predicted": 0.614,
+    "actual": 0.591,
+    "range_hit": 0.806
    }
   },
   "by_route": {
    "CVS->NYP": {
-    "trips": 559,
-    "brier": 0.1354,
-    "baseline_brier": 0.1442,
-    "predicted": 0.735,
-    "actual": 0.742,
+    "trips": 558,
+    "brier": 0.1352,
+    "baseline_brier": 0.1434,
+    "predicted": 0.737,
+    "actual": 0.746,
     "range_hit": 0.814
    },
    "CVS->WAS": {
-    "trips": 569,
-    "brier": 0.2029,
-    "baseline_brier": 0.21,
-    "predicted": 0.57,
-    "actual": 0.552,
-    "range_hit": 0.782
+    "trips": 567,
+    "brier": 0.2032,
+    "baseline_brier": 0.2094,
+    "predicted": 0.571,
+    "actual": 0.557,
+    "range_hit": 0.783
    },
    "NYP->CVS": {
-    "trips": 398,
-    "brier": 0.2266,
-    "baseline_brier": 0.2361,
+    "trips": 397,
+    "brier": 0.227,
+    "baseline_brier": 0.2366,
     "predicted": 0.523,
-    "actual": 0.465,
-    "range_hit": 0.817
+    "actual": 0.463,
+    "range_hit": 0.819
    },
    "WAS->CVS": {
-    "trips": 565,
-    "brier": 0.207,
-    "baseline_brier": 0.2137,
-    "predicted": 0.599,
-    "actual": 0.561,
-    "range_hit": 0.812
+    "trips": 564,
+    "brier": 0.2072,
+    "baseline_brier": 0.214,
+    "predicted": 0.6,
+    "actual": 0.56,
+    "range_hit": 0.814
    }
   },
   "by_month": {
    "2026-06": {
-    "trips": 89,
-    "brier": 0.1764,
-    "baseline_brier": 0.182,
-    "predicted": 0.526,
-    "actual": 0.607,
-    "range_hit": 0.831
+    "trips": 74,
+    "brier": 0.1838,
+    "baseline_brier": 0.1819,
+    "predicted": 0.533,
+    "actual": 0.635,
+    "range_hit": 0.838
    },
    "2026-07": {
     "trips": 385,
@@ -339,15 +339,15 @@
     "range_hit": 0.76
    },
    "2026-12": {
-    "trips": 256,
-    "brier": 0.1907,
-    "baseline_brier": 0.1936,
-    "predicted": 0.672,
-    "actual": 0.668,
-    "range_hit": 0.867
+    "trips": 266,
+    "brier": 0.1891,
+    "baseline_brier": 0.191,
+    "predicted": 0.671,
+    "actual": 0.673,
+    "range_hit": 0.872
    }
   },
-  "first": "2026-06-24",
+  "first": "2026-06-25",
   "last": "2026-12-21"
  },
  "replay_days": 180
