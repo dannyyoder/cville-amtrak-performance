@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:47:56+00:00",
+ "generated_at": "2027-01-01T17:44:13+00:00",
  "on_time_minutes": 15,
  "model": {
   "version": 1,
@@ -12,7 +12,7 @@
    "SHRINK": 3.0
   },
   "updated": "2026-11-01",
-  "last_checked": "2026-12-01"
+  "last_checked": "2027-01-01"
  },
  "live": {
   "trips": 3550,

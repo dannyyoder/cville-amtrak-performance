@@ -110,8 +110,42 @@
     "current_brier": 0.2074,
     "challenger_brier": 0.209
    }
+  },
+  {
+   "date": "2027-01-01",
+   "adopted": false,
+   "current": {
+    "HALF_LIFE": 20.0,
+    "SEASON": 1.0,
+    "SEASON_SIGMA": 30.0,
+    "DOW_WEIGHT": 0.5,
+    "WINDOW_DAYS": 455.0,
+    "SHRINK": 3.0
+   },
+   "challenger": {
+    "HALF_LIFE": 90.0,
+    "SEASON": 1.0,
+    "SEASON_SIGMA": 30.0,
+    "DOW_WEIGHT": 0.5,
+    "WINDOW_DAYS": 455.0,
+    "SHRINK": 3.0
+   },
+   "select": {
+    "from": "2026-09-03",
+    "to": "2026-12-01",
+    "trips": 971,
+    "current_brier": 0.1842,
+    "challenger_brier": 0.1824
+   },
+   "confirm": {
+    "from": "2026-12-02",
+    "to": "2026-12-31",
+    "trips": 367,
+    "current_brier": 0.1935,
+    "challenger_brier": 0.1947
+   }
   }
  ],
- "last_checked": "2026-12-01",
+ "last_checked": "2027-01-01",
  "updated": "2026-11-01"
 }
